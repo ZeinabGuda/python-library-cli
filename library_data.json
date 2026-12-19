@@ -1,0 +1,14 @@
+{
+    "python": {
+        "total": 2,
+        "borrowed": 0
+    },
+    "java": {
+        "total": 1,
+        "borrowed": 0
+    },
+    "html": {
+        "total": 3,
+        "borrowed": 0
+    }
+}
